@@ -1,24 +1,20 @@
-# Number Quest
+# Number Quest Sudoku
 
-A mobile-friendly HTML5 number-sequence puzzle game.
+A browser-based 9×9 Sudoku game with three difficulty levels.
 
-## Run locally
-Open `index.html` in a modern browser. No build tools or server are required.
-
-## Controls
-- Tap/click an answer to solve the sequence.
-- Use Hint for a clue.
-- Pause button or Escape key pauses the game.
-- Next Level advances after an answer.
+## Run
+Open `index.html` in a modern browser. No dependencies or build step are required.
 
 ## Features
-- Responsive desktop and mobile layout
-- Level progression and score
-- Combo scoring
-- Hint system
-- Pause / resume
-- Auto-save with browser localStorage
-- Achievement milestones
+- Real 9×9 Sudoku board and standard row, column, and 3×3 box rules
+- Easy, Medium, and Hard puzzles
+- Generated complete solution and puzzle with uniqueness checking
+- Number pad, keyboard number input, erase, notes, and hints
+- Timer, score, mistake limit, progress bar
+- Pause/resume and automatic local save using browser localStorage
+- Responsive layout for desktop and mobile
 
-## CrazyGames preparation
-This is a standalone HTML5 prototype. Test it in desktop and mobile browsers, check the CrazyGames SDK/integration requirements for your account, and add the required platform integration before submission if requested. This project does not claim approval or certification by CrazyGames.
+## GitHub Pages
+Upload `index.html`, `style.css`, `game.js`, and `README.md` to the repository root. In Settings → Pages, select Deploy from a branch, branch `main`, folder `/ (root)`, then Save.
+
+This is a standalone prototype and is not an official CrazyGames SDK integration or approval.
