@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101a33">
+<title>Number Quest Sudoku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="header">
+    <div><p class="eyebrow">NUMBER QUEST</p><h1>Sudoku <span>Quest</span></h1></div>
+    <div class="score"><small>SCORE</small><b id="score">0</b></div>
+  </header>
+
+  <section class="stats">
+    <div><small>DIFFICULTY</small><b id="difficultyLabel">Easy</b></div>
+    <div><small>TIME</small><b id="timer">00:00</b></div>
+    <div><small>MISTAKES</small><b id="mistakes">0 / 3</b></div>
+  </section>
+
+  <section class="game">
+    <div class="toolbar">
+      <label class="difficulty">Level
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <button id="newGame" class="small">New Game</button>
+      <button id="pause" class="small">Pause</button>
+    </div>
+
+    <div id="board" class="board" role="grid" aria-label="Sudoku board"></div>
+
+    <div class="number-pad" id="numberPad">
+      <button data-number="1">1</button><button data-number="2">2</button><button data-number="3">3</button>
+      <button data-number="4">4</button><button data-number="5">5</button><button data-number="6">6</button>
+      <button data-number="7">7</button><button data-number="8">8</button><button data-number="9">9</button>
+    </div>
+
+    <div class="tools">
+      <button id="notes" class="tool">✎ Notes: Off</button>
+      <button id="erase" class="tool">⌫ Erase</button>
+      <button id="hint" class="tool">✦ Hint <span id="hints">3</span></button>
+    </div>
+    <p id="message" class="message" aria-live="polite">Select an empty cell, then choose a number.</p>
+    <div class="progress"><span id="progress"></span></div>
+    <p class="progress-label" id="progressLabel">0 / 81 cells filled</p>
+  </section>
+
+  <section class="bottom">
+    <article><h3>How to play</h3><p>Fill the 9×9 grid. Every row, column and 3×3 box must contain the numbers 1 to 9 exactly once.</p></article>
+    <article><h3>Sudoku rules</h3><ul><li>No repeated number in a row.</li><li>No repeated number in a column.</li><li>No repeated number in a 3×3 box.</li></ul></article>
+  </section>
+  <footer>Number Quest Sudoku · Train your brain, one square at a time.</footer>
+</main>
+
+<div id="overlay" class="overlay hidden">
+  <div class="modal">
+    <h2 id="modalTitle">Game Paused</h2>
+    <p id="modalText">Your progress is saved.</p>
+    <button id="resume" class="primary">Resume</button>
+    <button id="restart" class="secondary">New Game</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
