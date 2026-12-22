@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="description" content="Number Quest is a relaxing number logic puzzle game.">
+  <title>Number Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div><p class="eyebrow">DAILY BRAIN TRAINING</p><h1>Number <span>Quest</span></h1></div>
+      <div class="scorebox"><small>SCORE</small><strong id="score">0</strong></div>
+    </header>
+
+    <section class="status">
+      <div><small>LEVEL</small><strong id="level">1</strong></div>
+      <div><small>TIME</small><strong id="timer">00:00</strong></div>
+      <div><small>COMBO</small><strong id="combo">×0</strong></div>
+      <div><small>MISTAKES</small><strong id="mistakes">0</strong></div>
+    </section>
+
+    <section class="game-panel">
+      <div class="panel-head">
+        <div><h2 id="modeTitle">Find the missing number</h2><p id="instructions">Choose the number that completes the pattern.</p></div>
+        <button id="pauseBtn" class="ghost">Pause</button>
+      </div>
+      <div id="question" class="question" aria-live="polite"></div>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" aria-live="polite">Ready? Choose your answer.</p>
+      <div class="actions">
+        <button id="hintBtn" class="secondary">Use Hint <span id="hintsLeft">(3)</span></button>
+        <button id="nextBtn" class="primary" disabled>Next Level</button>
+      </div>
+    </section>
+
+    <section class="lower">
+      <div class="card"><h3>How to play</h3><p>Study the number pattern and select the missing value. Correct answers earn points. Build a combo for bonus points.</p></div>
+      <div class="card"><h3>Achievements</h3><ul id="achievements"><li>🔒 Century Club — score 100</li><li>🔒 On Fire — 3 correct in a row</li><li>🔒 Puzzle Explorer — reach level 10</li><li>🔒 Flawless — finish without mistakes</li></ul></div>
+    </section>
+    <footer>Number Quest · Think smart, level up.</footer>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="dialog"><h2 id="overlayTitle">Paused</h2><p id="overlayText">Take a break. Your progress is saved.</p><button id="resumeBtn" class="primary">Resume Game</button><button id="restartBtn" class="secondary">Restart</button></div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="game.js"></script>
+</body>
+</html>
